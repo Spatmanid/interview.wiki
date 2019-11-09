@@ -9,3 +9,20 @@ Please contribute to this repository to help me make it better. Any new question
 # LinkedIn
 
 https://www.linkedin.com/in/spatmanid/
+
+## Topics
+
+1. Arrays
+2. Basic Algorithms
+3. Data Structures
+4. Design
+5. Dynamic Programming
+6. Graphs
+7. Lists
+8. Others
+9. Prefix - Suffix
+10. Recursion
+11. Searching
+12. Sorting
+13. Trees
+ 
